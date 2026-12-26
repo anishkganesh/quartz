@@ -1731,7 +1731,7 @@ button {
   font-weight: 500;
 }
 
-/* Header Auth Button (Login button - Grokipedia-style) */
+/* Header login button */
 .header-auth-btn {
   padding: 0.375rem 0.875rem;
   background: var(--foreground);
@@ -1783,7 +1783,7 @@ button {
   color: #f5f5f5;
 }
 
-/* Avatar Dropdown (Grokipedia-style one-liner) */
+/* Avatar dropdown */
 .avatar-dropdown {
   position: absolute;
   top: calc(100% + 0.5rem);
